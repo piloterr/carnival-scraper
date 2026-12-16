@@ -14,7 +14,7 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Carnival Search API](#carnival-search-api) | `/v2/carnival/search` | 2 | List Carnival cruise itineraries from the cruise search page |
+| [Carnival Search API](#carnival-search-api) | `/v2/carnival/search` | 200 | List Carnival cruise itineraries from the cruise search page |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 List Carnival cruise itineraries from the cruise search page: ship, ports, starting fare, and duration.
 
-`GET | POST https://api.piloterr.com/v2/carnival/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/carnival/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -222,7 +222,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/carnival/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/carnival/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Carnival Cruise Line API return?
 
